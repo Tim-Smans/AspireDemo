@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/libs/">
+    <Project Path="AspireDemo.Application/AspireDemo.Application.csproj" />
+    <Project Path="AspireDemo.Contracts/AspireDemo.Contracts.csproj" />
+    <Project Path="AspireDemo.Domain/AspireDemo.Domain.csproj" />
+    <Project Path="AspireDemo.Infrastructure/AspireDemo.Infrastructure.csproj" />
+  </Folder>
+  <Project Path="AspireDemo.ApiService/AspireDemo.ApiService.csproj" />
+  <Project Path="AspireDemo.AppHost/AspireDemo.AppHost.csproj" />
+  <Project Path="AspireDemo.ServiceDefaults/AspireDemo.ServiceDefaults.csproj" />
+  <Project Path="AspireDemo.Web/AspireDemo.Web.csproj" />
+</Solution>
